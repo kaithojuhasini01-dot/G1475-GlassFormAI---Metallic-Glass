@@ -24,4 +24,4 @@ As documented earlier, our public dataset lacked negative examples (alloys with 
 ## 5. How to Run the Tool
 The tool is executed via the terminal using Streamlit:
 ```bash
-python -m streamlit run src/app.py
+python -m streamlit run src/14_app.py

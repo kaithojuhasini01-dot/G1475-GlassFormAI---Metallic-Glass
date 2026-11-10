@@ -17,7 +17,7 @@ df = pd.read_csv(input_file)
 formula_column = 'Composition' 
 
 print(f"Original dataset shape: {df.shape}")
-print(f"Preview of original data:\n{df.head()}\n")
+print(f"Preview of original data:\n{df.head()}\n")                                          
 
 # ---------------------------------------------------------
 # 2. DEFINE THE FUNCTION TO EXTRACT ELEMENTAL FRACTIONS
